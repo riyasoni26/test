@@ -6,7 +6,7 @@ public class Main{
         PersonalDetail obj1 = new PersonalDetail("Rohan");
         obj.getName();
         obj1.getName();
-        obj1.setName("Rohit");
+//        obj1.setName("Rohit");
         obj1.getName();
     }
 }
