@@ -12,4 +12,8 @@ public class PersonalDetail {
     void setName(String n) {
         name=n;
     }
+
+    void address(){
+        System.out.println("address is ");
+    }
 }

@@ -8,5 +8,6 @@ public class Main{
         obj1.getName();
 //        obj1.setName("Rohit");
         obj1.getName();
+        obj1.address();
     }
 }
